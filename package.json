@@ -1,0 +1,25 @@
+{
+  "name": "saicauditionspage",
+  "version": "1.0.0",
+  "description": "round 1 audition task to build audtion registration page",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "express"
+  ],
+  "author": "thisIsManasTripathi",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "ejs": "^4.0.1",
+    "express": "^5.2.1",
+    "nodemon": "^3.1.11",
+    "pg": "^8.17.1",
+    "pretty-checkbox": "^3.0.3"
+  },
+  "devDependencies": {
+    "browser-sync": "^3.0.4"
+  }
+}
